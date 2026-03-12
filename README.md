@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋 I'm Pranav
 
-<!--
-**Pranav021626/Pranav021626** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTECH IT STUDENT
 
-Here are some ideas to get you started:
+💻 Skills
+- Java
+- Python
+- Data Structures
+- Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently Learning
+- AI & ML
+- Blockchain
+- Cloud Computing
+- Coding
+- Data Structures
+
+📫 Contact
+- Email: 2503031087054@paruluniversity.ac.in
+- LinkedIn: https://www.linkedin.com/in/pranav-ramnani-80885524a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- leetcode: https://leetcode.com/u/pranav_0216/
