@@ -1,21 +1,57 @@
-# Hi 👋 I'm Pranav
+Hey there, I'm Pranav Ramnani! 👋
 
-🎓 BTECH IT STUDENT
+💻 IT Student | Aspiring Software Developer 🚀
 
-💻 Skills
-- Java
-- Python
-- Data Structures
-- Web Development
+Welcome to my GitHub profile! I'm an Information Technology student passionate about technology, problem-solving, and continuous learning.
 
-🚀 Currently Learning
-- AI & ML
-- Blockchain
-- Cloud Computing
-- Coding
-- Data Structures
+I believe in learning by doing, improving every day, and turning ideas into practical projects.
 
-📫 Contact
-- Email: 2503031087054@paruluniversity.ac.in
-- LinkedIn: https://www.linkedin.com/in/pranav-ramnani-80885524a?utm_source=share_via&utm_content=profile&utm_medium=member_android
-- leetcode: https://leetcode.com/u/pranav_0216/
+---
+
+🙋‍♂️ About Me
+
+- 🎓 Information Technology student
+- 💻 Practicing Data Structures and Algorithms
+- 🧠 Improving my problem-solving skills through LeetCode
+- 🌱 Exploring Data Science, and Artificial Intelligence
+- 🎯 Working toward building useful projects and growing as a developer
+- 🤝 Always open to learning, collaboration, and new opportunities
+
+---
+
+🛠️ Technologies & Tools
+
+Languages I'm learning:
+C • C++ • Java
+
+Tools & Platforms:
+Git • GitHub • VS Code • LeetCode
+
+---
+
+📚 Currently Learning
+
+- Data Structures and Algorithms
+- Programming and problem-solving
+- Data Science and Machine Learning
+- Software development fundamentals
+
+---
+
+🎯 My Goals
+
+- Solve coding problems consistently
+- Build real-world projects
+- Strengthen my technical skills
+- Collaborate with other developers
+- Prepare for future internships and placement opportunities
+
+---
+
+🤝 Connect With Me
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my learning journey.
+
+Keep Learning. Keep Building. Keep Growing. 🚀
