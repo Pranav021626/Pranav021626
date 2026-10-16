@@ -1,4 +1,4 @@
-Hey there, I'm Pranav Ramnani! 👋
+# Hey there, I'm Pranav Ramnani! 👋
 
 💻 IT Student | Aspiring Software Developer 🚀
 
